@@ -32,3 +32,9 @@ pico-cli app launch com.zuhalsicim.orbitalpulse
 
 ## License
 MIT License — see [LICENSE](LICENSE).
+
+## Live Submission & Demo Links (PICO Space Program)
+
+- **Devpost Entry:** https://devpost.com/software/orbital-pulse-spatial-ai-astrodynamics-lab
+- **Demo Walkthrough (YouTube):** https://www.youtube.com/watch?v=L-i8J0KkfGA
+- **Spatial SDK Verification:** Targets PICO OS 6 Spatial SDK (`6.3.4`, `com.pico.spatial.*` volumetric `960x960x960dp` tabletop) with offline deterministic Hohmann Δv & Tsiolkovsky propulsion fallback.
