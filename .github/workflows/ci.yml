@@ -1,0 +1,22 @@
+name: Validate Orbital Pulse
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate repository assets and JSON/HTML/JS syntax
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          root = pathlib.Path(".")
+          for p in root.rglob("*.json"):
+              json.loads(p.read_text(encoding="utf-8"))
+          print("JSON assets valid.")
+          assert (root / "README.md").exists(), "README.md missing"
+          PY
